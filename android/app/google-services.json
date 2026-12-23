@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "73712036420",
+    "project_id": "leavexa",
+    "storage_bucket": "leavexa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:73712036420:android:2db6ce88ec2f0d418cea11",
+        "android_client_info": {
+          "package_name": "com.leavexa.leavexa"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "73712036420-boq9t5ml51t53pofdu8p56gp5cdfd2lq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.leavexa.leavexa",
+            "certificate_hash": "ed089380e0d453b4e5ba5fd1cd66bef4c17fd186"
+          }
+        },
+        {
+          "client_id": "73712036420-melrof96gno738b9sdp37dm4e288m1qm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARUe5J3W9oG6k9isH-maxQXER88PDCm3o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "73712036420-melrof96gno738b9sdp37dm4e288m1qm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "73712036420-g44oqvj8qviadudphtkc9m35srdstd9f.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.leavexa.leavexa"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

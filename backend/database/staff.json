@@ -1,0 +1,14 @@
+[
+  {"email":"admin.lu@gmail.com","fullName":"System Administrator","employeeId":"ADMIN-001","role":"admin","departmentId":null,"designation":"System Administrator"},
+  {"email":"registrar.lu@gmail.com","fullName":"Office of the Registrar","employeeId":"REG-001","role":"registrar","departmentId":null,"designation":"Registrar"},
+  {"email":"head.cse.lu@gmail.com","fullName":"Department Head (CSE)","employeeId":"HEAD-CSE-001","role":"department_head","departmentId":"dept_cse","designation":"Department Head"},
+  {"email":"head.eee.lu@gmail.com","fullName":"Department Head (EEE)","employeeId":"HEAD-EEE-001","role":"department_head","departmentId":"dept_eee","designation":"Department Head"},
+  {"email":"head.bba.lu@gmail.com","fullName":"Department Head (BBA)","employeeId":"HEAD-BBA-001","role":"department_head","departmentId":"dept_bba","designation":"Department Head"},
+  {"email":"head.ce.lu@gmail.com","fullName":"Department Head (CE)","employeeId":"HEAD-CE-001","role":"department_head","departmentId":"dept_civil","designation":"Department Head"},
+  {"email":"head.law.lu@gmail.com","fullName":"Department Head (Law)","employeeId":"HEAD-LAW-001","role":"department_head","departmentId":"dept_law","designation":"Department Head"},
+  {"email":"head.arch.lu@gmail.com","fullName":"Department Head (Architecture)","employeeId":"HEAD-ARCH-001","role":"department_head","departmentId":"dept_arch","designation":"Department Head"},
+  {"email":"head.ph.lu@gmail.com","fullName":"Department Head (Public Health)","employeeId":"HEAD-PH-001","role":"department_head","departmentId":"dept_public_health","designation":"Department Head"},
+  {"email":"head.thm.lu@gmail.com","fullName":"Department Head (THM)","employeeId":"HEAD-THM-001","role":"department_head","departmentId":"dept_thm","designation":"Department Head"},
+  {"email":"head.islamic.lu@gmail.com","fullName":"Department Head (Islamic Studies)","employeeId":"HEAD-IS-001","role":"department_head","departmentId":"dept_islamic_studies","designation":"Department Head"},
+  {"email":"head.english.lu@gmail.com","fullName":"Department Head (English)","employeeId":"HEAD-ENG-001","role":"department_head","departmentId":"dept_english","designation":"Department Head"}
+]
